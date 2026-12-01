@@ -37,5 +37,6 @@ Table Albums {
   albumID int [pk, increment, not null]
   albumName varchar(100) [not null]
   artistName varchar(60) [not null]
+  creationDate date [not null, default: `CURRENT_DATE`]
 }
 ```
