@@ -15,7 +15,12 @@
     - PlaylistID
     - PlaylistName
     - CreationDate
+4. Album
+    - AlbumID
+    - AlbumTitle
+    - ArtistName
 ### Relationships
 - Song is in Playlist M:M
 - Song has Genre M:1
 - Genre defines Playlist 1:M
+- Song is in an Album M:1
